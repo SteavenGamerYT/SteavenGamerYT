@@ -1,8 +1,8 @@
 # SteavenGamerYT
 ![Profile Image](https://avatars.githubusercontent.com/u/62666559?v=4)
 
-<p align="center"><a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=SteavenGamerYT&show_icons=true&theme=tokyonight" />
+<p align="center"><a href="https://github.com/stats-organization/github-stats-extended">
+  <img align="center" src="https://github-stats-extended.vercel.app/api?username=SteavenGamerYT&show_icons=true&theme=tokyonight" />
 </a></p>
 ### 👷 Check out what I'm currently working on
 {{ range recentContributions 5 }}
@@ -21,7 +21,7 @@
 - [{{ .Repo.Name }}]({{ .Repo.URL }}) - {{ .Repo.Description }}
 {{- end }}
 ### 📰 Recent Blog Posts
-{{ range rss "http://website.omarhanykasban.online/index.xml" 5 }}
+{{ range rss "http://arabcraft.omarhanykasban.online:5050/index.xml" 5 }}
 - [{{ .Title }}]({{ .URL }})
 {{- end }}
 ### 📫 How to reach me:
